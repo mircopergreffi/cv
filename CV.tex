@@ -1,0 +1,135 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[a4paper,top=2cm,bottom=2cm,left=2.2cm,right=2.2cm]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+% Titoli di sezione: maiuscoletto con filetto
+\titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\vspace{-0.6ex}\titlerule]
+\titlespacing*{\section}{0pt}{2.2ex}{1.2ex}
+
+\setlist[itemize]{leftmargin=1.4em,topsep=0.3ex,itemsep=0.15ex,parsep=0pt}
+
+% \voce{Titolo}{Date}{Ente}{Luogo}
+\newcommand{\voce}[4]{%
+  \begin{tabularx}{\textwidth}{@{}X r@{}}
+    \textbf{#1} & #2 \\
+    \textit{#3} & \textit{#4} \\
+  \end{tabularx}\par\vspace{0.3ex}}
+
+\begin{document}
+
+%----------------------------------------------------------
+\begin{center}
+  {\Huge\scshape Mirco Pergreffi}\\[1.2ex]
+  Reggio Emilia \quad$\cdot$\quad
+  +39 342 0411881 \quad$\cdot$\quad
+  \href{mailto:mircopergreffi@gmail.com}{mircopergreffi@gmail.com}
+\end{center}
+
+%----------------------------------------------------------
+\section{Profilo}
+Ingegnere meccatronico con esperienza in ricerca e sviluppo nel settore
+manifatturiero. Mi occupo dello sviluppo di nuovi prodotti e del miglioramento
+di quelli esistenti, dalla progettazione all'industrializzazione: progettazione
+e costruzione delle attrezzature, ottimizzazione dei processi produttivi e
+gestione tecnica dei fornitori.
+
+%----------------------------------------------------------
+\section{Esperienze professionali}
+
+\voce{Ricerca e Sviluppo}{Set 2022 -- Oggi}{Braglia S.r.l.}{Reggio Emilia}
+\begin{itemize}
+  \item Sviluppo di nuovi prodotti e miglioramento di quelli esistenti, sia
+        sul piano progettuale sia su quello produttivo.
+  \item Progettazione e costruzione di nuove attrezzature di produzione e
+        miglioramento di quelle esistenti.
+  \item Ottimizzazione dei processi industriali.
+  \item Rapporti tecnici con fornitori di diverse tecnologie: fonderie di
+        pressofusione, fonderie per gravità, lavorazioni meccaniche e
+        stampaggio di materie plastiche.
+\end{itemize}
+
+\vspace{1ex}
+\voce{Tirocinio curricolare (Laurea Magistrale)}{Mar 2021 -- Feb 2022}{Braglia S.r.l.}{Reggio Emilia}
+\begin{itemize}
+  \item Sviluppo del progetto di tesi magistrale in ambito aziendale.
+  \item Supporto alle attività dell'ufficio tecnico.
+\end{itemize}
+
+%----------------------------------------------------------
+\section{Formazione}
+
+\voce{Laurea Magistrale in Ingegneria Meccatronica}{2019 -- in corso}{Università degli Studi di Modena e Reggio Emilia}{Reggio Emilia}
+\begin{itemize}
+  \item Percorso quasi completato: restano un esame e la discussione della tesi.
+\end{itemize}
+
+\vspace{1ex}
+\voce{Programma Erasmus}{Ott 2019 -- Mar 2020}{Technische Universität München (TUM)}{Monaco di Baviera, Germania}
+
+\vspace{1ex}
+\voce{Laurea Triennale in Ingegneria Meccatronica}{2016 -- 2019}{Università degli Studi di Modena e Reggio Emilia}{Reggio Emilia}
+\begin{itemize}
+  \item Tesi: \textit{Deep Learning per il riconoscimento di guasti nei
+        cuscinetti di motori elettrici}
+  \item Voto finale: 103/110
+\end{itemize}
+
+\vspace{1ex}
+\voce{Diploma di Perito in Meccanica, Meccatronica ed Energia}{2011 -- 2016}{I.I.S. ``L.~Nobili''}{Reggio Emilia}
+\begin{itemize}
+  \item Voto finale: 96/100
+\end{itemize}
+
+%----------------------------------------------------------
+\section{Competenze}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+  \textbf{Tecniche}   & Sviluppo prodotto, industrializzazione, progettazione di
+                        attrezzature, miglioramento dei processi produttivi \\[0.4ex]
+  \textbf{Tecnologie} & Pressofusione, fusione in gravità, lavorazioni meccaniche,
+                        stampaggio plastico \\
+\end{tabularx}
+
+%----------------------------------------------------------
+\section{Software}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+  \textbf{Creo Elements/Direct Modeling} & Padronanza elevata, uso quotidiano in
+                        azienda; integrazione con sistemi PDM/PLM. Corso di
+                        formazione durante il tirocinio \\[0.4ex]
+  \textbf{Creo Parametric} & Corso di formazione durante il tirocinio e utilizzo
+                        in ambito lavorativo \\[0.4ex]
+  \textbf{SolidWorks}  & Corso pomeridiano extracurricolare alle superiori ed
+                        esame universitario (Laurea Triennale) \\[0.4ex]
+  \textbf{Cimatron}    & CAD/CAM, appreso durante il percorso scolastico alle
+                        superiori \\[0.4ex]
+  \textbf{KiCad}       & Progettazione elettronica per progetti personali e
+                        lavorativi \\[0.4ex]
+  \textbf{ElmerFEM, Particleworks} & Simulazione, appresi e utilizzati in ambito
+                        lavorativo \\
+\end{tabularx}
+
+%----------------------------------------------------------
+\section{Lingue}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+  \textbf{Italiano} & Madrelingua \\[0.4ex]
+  \textbf{Inglese}  & Livello C1 \\
+\end{tabularx}
+
+%----------------------------------------------------------
+\vfill
+{\footnotesize\itshape
+Autorizzo il trattamento dei miei dati personali presenti nel CV ai sensi del
+Regolamento UE 2016/679 (GDPR) e del D.Lgs. 196/2003 e successive modifiche.\par}
+
+\end{document}
