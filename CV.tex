@@ -2,7 +2,7 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[english]{babel}
+\usepackage[italian]{babel}
 \usepackage{lmodern}
 \usepackage{microtype}
 \usepackage[a4paper,top=2cm,bottom=2cm,left=2.2cm,right=2.2cm]{geometry}
@@ -27,6 +27,9 @@
     \textit{#3} & \textit{#4} \\
   \end{tabularx}\par\vspace{0.3ex}}
 
+% Separatore in linea: cerchio pieno
+\newcommand{\sep}{\unskip\enspace\textbullet\enspace\ignorespaces}
+
 \begin{document}
 
 %----------------------------------------------------------
@@ -39,32 +42,27 @@
 
 %----------------------------------------------------------
 \section{Profilo}
-Ingegnere meccatronico con esperienza in ricerca e sviluppo nel settore
-manifatturiero. Mi occupo dello sviluppo di nuovi prodotti e del miglioramento
-di quelli esistenti, dalla progettazione all'industrializzazione: progettazione
-e costruzione delle attrezzature, ottimizzazione dei processi produttivi e
-gestione tecnica dei fornitori.
+Laureato in ingegneria meccatronica in ricerca e sviluppo nel settore manifatturiero.
+Seguo i prodotti dalla progettazione all'industrializzazione: attrezzature
+di produzione, ottimizzazione dei processi e gestione tecnica dei fornitori.
 
 %----------------------------------------------------------
 \section{Esperienze professionali}
 
 \voce{Ricerca e Sviluppo}{Set 2022 -- Oggi}{Braglia S.r.l.}{Reggio Emilia}
 \begin{itemize}
-  \item Sviluppo di nuovi prodotti e miglioramento di quelli esistenti, sia
-        sul piano progettuale sia su quello produttivo.
-  \item Progettazione e costruzione di nuove attrezzature di produzione e
-        miglioramento di quelle esistenti.
-  \item Ottimizzazione dei processi industriali.
-  \item Rapporti tecnici con fornitori di diverse tecnologie: fonderie di
-        pressofusione, fonderie per gravità, lavorazioni meccaniche e
-        stampaggio di materie plastiche.
+  \item Sviluppo di nuovi prodotti e miglioramento di quelli esistenti.
+  \item Progettazione e costruzione di attrezzature di produzione.
+  \item Ottimizzazione dei processi produttivi.
+  \item Gestione tecnica dei fornitori: pressofusione, fusione in gravità,
+        lavorazioni meccaniche, stampaggio plastico, additive manufacturing.
 \end{itemize}
 
 \vspace{1ex}
 \voce{Tirocinio curricolare (Laurea Magistrale)}{Mar 2021 -- Feb 2022}{Braglia S.r.l.}{Reggio Emilia}
 \begin{itemize}
-  \item Sviluppo del progetto di tesi magistrale in ambito aziendale.
-  \item Supporto alle attività dell'ufficio tecnico.
+  \item Tesi magistrale.
+  \item Supporto all'ufficio tecnico.
 \end{itemize}
 
 %----------------------------------------------------------
@@ -72,7 +70,7 @@ gestione tecnica dei fornitori.
 
 \voce{Laurea Magistrale in Ingegneria Meccatronica}{2019 -- in corso}{Università degli Studi di Modena e Reggio Emilia}{Reggio Emilia}
 \begin{itemize}
-  \item Percorso quasi completato: restano un esame e la discussione della tesi.
+  \item Restano un esame e la discussione della tesi.
 \end{itemize}
 
 \vspace{1ex}
@@ -83,48 +81,61 @@ gestione tecnica dei fornitori.
 \begin{itemize}
   \item Tesi: \textit{Deep Learning per il riconoscimento di guasti nei
         cuscinetti di motori elettrici}
-  \item Voto finale: 103/110
+  \item Voto: 103/110
 \end{itemize}
 
 \vspace{1ex}
 \voce{Diploma di Perito in Meccanica, Meccatronica ed Energia}{2011 -- 2016}{I.I.S. ``L.~Nobili''}{Reggio Emilia}
 \begin{itemize}
-  \item Voto finale: 96/100
+  \item Voto: 96/100
 \end{itemize}
 
 %----------------------------------------------------------
-\section{Competenze}
-\begin{tabularx}{\textwidth}{@{}l X@{}}
-  \textbf{Tecniche}   & Sviluppo prodotto, industrializzazione, progettazione di
-                        attrezzature, miglioramento dei processi produttivi \\[0.4ex]
-  \textbf{Tecnologie} & Pressofusione, fusione in gravità, lavorazioni meccaniche,
-                        stampaggio plastico \\
-\end{tabularx}
+\section{Lingue}
+Italiano madrelingua \quad$\cdot$\quad Inglese C1
 
 %----------------------------------------------------------
 \section{Software}
 \begin{tabularx}{\textwidth}{@{}l X@{}}
-  \textbf{Creo Elements/Direct Modeling} & Padronanza elevata, uso quotidiano in
-                        azienda; integrazione con sistemi PDM/PLM. Corso di
-                        formazione durante il tirocinio \\[0.4ex]
-  \textbf{Creo Parametric} & Corso di formazione durante il tirocinio e utilizzo
-                        in ambito lavorativo \\[0.4ex]
-  \textbf{SolidWorks}  & Corso pomeridiano extracurricolare alle superiori ed
-                        esame universitario (Laurea Triennale) \\[0.4ex]
-  \textbf{Cimatron}    & CAD/CAM, appreso durante il percorso scolastico alle
-                        superiori \\[0.4ex]
-  \textbf{KiCad}       & Progettazione elettronica per progetti personali e
-                        lavorativi \\[0.4ex]
-  \textbf{ElmerFEM, Particleworks} & Simulazione, appresi e utilizzati in ambito
-                        lavorativo \\
+  \textbf{Creo Elements/Direct Modeling} & Padronanza elevata, uso quotidiano,
+                        integrazione con PDM/PLM; corso durante il tirocinio \\[0.4ex]
+  \textbf{Creo Parametric} & Corso durante il tirocinio, uso in ambito lavorativo \\[0.4ex]
+  \textbf{SolidWorks}      & Corso extracurricolare alle superiori, esame
+                             universitario \\[0.4ex]
+  \textbf{Cimatron}        & CAD/CAM, studiato alle superiori \\[0.4ex]
+  \textbf{KiCad}           & Progetti elettronici personali e lavorativi \\[0.4ex]
+  \textbf{ElmerFEM, Particleworks} & Simulazione, uso in ambito lavorativo \\
 \end{tabularx}
 
 %----------------------------------------------------------
-\section{Lingue}
-\begin{tabularx}{\textwidth}{@{}l X@{}}
-  \textbf{Italiano} & Madrelingua \\[0.4ex]
-  \textbf{Inglese}  & Livello C1 \\
-\end{tabularx}
+\section{Progetti personali}
+
+\textbf{PYD01} \hfill
+\href{https://github.com/mircopergreffi/pyd01}{\texttt{github.com/mircopergreffi/pyd01}}\par\vspace{0.3ex}
+Scheda basata su ESP32-S progettata in KiCad, compatibile ESPHome
+\sep Relè per comandare elettrodomestici e dispositivi, ingressi e uscite optoisolati
+\sep Alimentazione da USB o da tensione esterna fino a 28\,V con buck converter integrato\par
+
+\vspace{1ex}
+\textbf{LED Tester} \hfill
+\href{https://github.com/homerowkb/led-tester}{\texttt{github.com/homerowkb/led-tester}}\par\vspace{0.3ex}
+PCB progettato in KiCad per provare la retroilluminazione dei tasti di una tastiera meccanica: 16 switch Gateron low-profile hot-swap in griglia 4x4
+\sep 8 tasti con LED bianchi pilotati da un driver DC/DC step-up (AP3019A), 8 con LED RGB a driver integrato (SK6805)
+\sep Tutti i segnali accessibili tramite connettore a pettine 2x10\par
+
+\vspace{1ex}
+\textbf{Cloudflare DDNS} \hfill
+\href{https://github.com/mircopergreffi/cloudflare-ddns}{\texttt{github.com/mircopergreffi/cloudflare-ddns}}\par\vspace{0.3ex}
+Software in C che rileva il cambio dell'IP pubblico e aggiorna automaticamente i record DNS di Cloudflare
+\sep Progettato per essere estremamente leggero e funzionare su hardware con poche risorse, come router e access point (es.\ MikroTik hAP ax)
+\sep Container Docker con il solo eseguibile compilato staticamente: immagine di 2,4\,MB e circa 1\,MB di RAM in esecuzione\par
+
+\vspace{1ex}
+\textbf{Work Hours} \hfill
+\href{https://github.com/mircopergreffi/worktracker}{\texttt{github.com/mircopergreffi/worktracker}}\par\vspace{0.3ex}
+App Android sviluppata con Claude Code per sperimentare lo sviluppo software assistito dall'intelligenza artificiale
+\sep App per registrare inizio e fine lavoro per cliente e progetto, con storico filtrabile e stima dell'orario di fine giornata
+\sep Timbratura a mani libere tramite riconoscimento di segnali acustici (es.\ un fischio) dal microfono\par
 
 %----------------------------------------------------------
 \vfill
